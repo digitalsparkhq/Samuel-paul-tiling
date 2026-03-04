@@ -1,0 +1,101 @@
+---
+// Pricing.astro - Two-Column Visual & Financial Breakdown
+---
+<section id="pricing" class="py-24 bg-slate-50 border-b-2 border-slate-300">
+  <div class="max-w-7xl mx-auto px-8 lg:px-16 xl:px-20">
+    
+    <div class="text-center max-w-3xl mx-auto mb-16 md:mb-24">
+      <h2 class="text-3xl md:text-5xl font-black text-brand-blue tracking-tight mb-6">Transparent Pricing.</h2>
+      <p class="text-slate-500 text-lg font-light leading-relaxed">
+        No hidden fees. No guesswork. Here is exactly what goes into a typical premium kitchen splashback installation, and the exact standard of finish you can expect.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+      
+      <div class="relative group mx-auto w-full max-w-lg lg:max-w-none">
+        <div class="absolute -inset-4 md:-inset-5 bg-transparent border-2 border-accent/40 translate-x-3 translate-y-3 z-0 transition-transform duration-500 group-hover:translate-x-4 group-hover:translate-y-4"></div>
+        <div class="absolute -inset-4 md:-inset-5 bg-brand-blue/5 border border-brand-blue/10 -translate-x-2 -translate-y-2 z-0"></div>
+        
+        <div class="relative z-10 bg-white p-2 shadow-2xl shadow-slate-300/50 border border-slate-200">
+          <img 
+            src="/images/pricing-image.jpg" 
+            alt="Premium Kitchen Splashback Tiling Example" 
+            class="w-full h-auto aspect-[4/3] object-cover" 
+          />
+          <div class="absolute bottom-6 right-6 bg-brand-blue text-white text-xs font-black uppercase tracking-widest px-5 py-3 shadow-lg flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-accent animate-pulse"></span>
+            The £750 Standard
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white border border-slate-200 shadow-xl shadow-slate-200/40 rounded-none overflow-hidden relative z-10">
+        <div class="bg-brand-blue p-8 md:p-10 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 border-b-4 border-accent">
+          <div>
+            <h3 class="text-2xl font-black text-white tracking-tight">Standard Splashback</h3>
+            <p class="text-slate-300 text-sm mt-2 font-medium tracking-wide">Approx. 3-4 square meters</p>
+          </div>
+          <div class="text-4xl md:text-5xl font-black text-accent">
+            £750
+          </div>
+        </div>
+
+        <div class="p-8 md:p-10">
+          <h4 class="text-xs font-black uppercase tracking-widest text-slate-400 mb-6 border-b-2 border-slate-100 pb-3">Investment Breakdown</h4>
+          
+          <ul class="space-y-5 text-sm md:text-base text-brand-blue font-medium">
+            <li class="flex justify-between items-center group">
+              <span class="flex items-center gap-4">
+                <span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-accent transition-colors"></span> 
+                Premium Tiles <span class="text-slate-400 text-xs font-normal hidden sm:inline">(Client Allowance)</span>
+              </span>
+              <span class="font-bold text-slate-500">~£150</span>
+            </li>
+            <li class="flex justify-between items-center group">
+              <span class="flex items-center gap-4">
+                <span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-accent transition-colors"></span> 
+                High-Grab Flexible Adhesive
+              </span>
+              <span class="font-bold text-slate-500">£45</span>
+            </li>
+            <li class="flex justify-between items-center group">
+              <span class="flex items-center gap-4">
+                <span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-accent transition-colors"></span> 
+                Mould-Resistant Premium Grout
+              </span>
+              <span class="font-bold text-slate-500">£30</span>
+            </li>
+            <li class="flex justify-between items-center group">
+              <span class="flex items-center gap-4">
+                <span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-accent transition-colors"></span> 
+                Metal Edge Trims & Spacers
+              </span>
+              <span class="font-bold text-slate-500">£25</span>
+            </li>
+            <li class="flex justify-between items-center group">
+              <span class="flex items-center gap-4">
+                <span class="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-accent transition-colors"></span> 
+                Professional Colour-Matched Silicone
+              </span>
+              <span class="font-bold text-slate-500">£20</span>
+            </li>
+            <li class="flex justify-between items-center pt-5 border-t-2 border-slate-100 mt-2">
+              <span class="flex items-center gap-4 font-black uppercase tracking-wide text-brand-blue">
+                <span class="w-2 h-2 rounded-full bg-brand-blue"></span> 
+                Precision Labor & Prep Work
+              </span>
+              <span class="font-black text-brand-blue text-lg">£480</span>
+            </li>
+          </ul>
+
+          <div class="mt-10 p-5 bg-slate-50 border-l-4 border-accent text-xs text-slate-500 leading-relaxed font-medium">
+            <span class="font-bold text-brand-blue uppercase tracking-widest block mb-1">Please Note:</span>
+            This is a representative example to demonstrate our transparent quoting process. Every job is unique. We provide a fixed-price written quote after every site visit before any work commences.
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</section>

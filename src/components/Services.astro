@@ -1,0 +1,81 @@
+---
+// Services.astro - Precision Offerings Grid
+---
+<section id="services" class="py-24 bg-white border-b-2 border-slate-300">
+  <div class="max-w-7xl mx-auto px-8 lg:px-16 xl:px-20">
+    
+    <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+      <div class="max-w-2xl">
+        <h2 class="text-3xl md:text-5xl font-black text-brand-blue tracking-tight mb-6">Precision Expertise.</h2>
+        <p class="text-slate-500 text-lg font-light leading-relaxed">
+          Specializing in high-end domestic transformations across Cambridgeshire. From intricate splashbacks to complete wet room tanking and large-format floor installations.
+        </p>
+      </div>
+      
+      <button class="open-quote cursor-pointer shrink-0 border-b-2 border-accent text-brand-blue font-black uppercase tracking-widest pb-1 hover:text-accent transition-colors flex items-center gap-2">
+        Discuss Your Project 
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-5 h-5">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-10">
+      
+      <div class="group bg-slate-50 border border-slate-200 overflow-hidden hover:shadow-xl hover:shadow-slate-200/50 transition-all duration-300 cursor-pointer">
+        <div class="relative h-64 overflow-hidden border-b border-slate-200">
+          <div class="absolute inset-0 bg-brand-blue/10 group-hover:bg-transparent transition-colors duration-300 z-10"></div>
+          <img 
+            src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=800&q=80" 
+            alt="Kitchen Splashback Tiling" 
+            class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 ease-out"
+          />
+        </div>
+        <div class="p-8">
+          <div class="text-accent font-black text-xs uppercase tracking-widest mb-3">01 // Kitchens</div>
+          <h3 class="text-xl font-bold text-brand-blue mb-4 group-hover:text-accent transition-colors">Splashbacks & Upgrades</h3>
+          <p class="text-slate-500 text-sm leading-relaxed font-medium">
+            Flawless edge-to-edge finishes to protect and elevate your culinary space. Precision cuts around sockets and perfectly aligned grout lines.
+          </p>
+        </div>
+      </div>
+
+      <div class="group bg-slate-50 border border-slate-200 overflow-hidden hover:shadow-xl hover:shadow-slate-200/50 transition-all duration-300 cursor-pointer">
+        <div class="relative h-64 overflow-hidden border-b border-slate-200">
+          <div class="absolute inset-0 bg-brand-blue/10 group-hover:bg-transparent transition-colors duration-300 z-10"></div>
+          <img 
+            src="https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=800&q=80" 
+            alt="Bathroom and Wet Room Tiling" 
+            class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 ease-out"
+          />
+        </div>
+        <div class="p-8">
+          <div class="text-accent font-black text-xs uppercase tracking-widest mb-3">02 // Bathrooms</div>
+          <h3 class="text-xl font-bold text-brand-blue mb-4 group-hover:text-accent transition-colors">Wet Room Installations</h3>
+          <p class="text-slate-500 text-sm leading-relaxed font-medium">
+            Complete waterproofing (tanking) and precision tiling for seamless, luxury wet room transformations that stand the test of time.
+          </p>
+        </div>
+      </div>
+
+      <div class="group bg-slate-50 border border-slate-200 overflow-hidden hover:shadow-xl hover:shadow-slate-200/50 transition-all duration-300 cursor-pointer">
+        <div class="relative h-64 overflow-hidden border-b border-slate-200">
+          <div class="absolute inset-0 bg-brand-blue/10 group-hover:bg-transparent transition-colors duration-300 z-10"></div>
+          <img 
+            src="https://images.unsplash.com/photo-1615876234886-fd9a39fda97f?auto=format&fit=crop&w=800&q=80" 
+            alt="Wall and Floor Tiling" 
+            class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 ease-out"
+          />
+        </div>
+        <div class="p-8">
+          <div class="text-accent font-black text-xs uppercase tracking-widest mb-3">03 // Floors & Walls</div>
+          <h3 class="text-xl font-bold text-brand-blue mb-4 group-hover:text-accent transition-colors">Large Format Tiling</h3>
+          <p class="text-slate-500 text-sm leading-relaxed font-medium">
+            Expert installation of large format, porcelain, natural stone, and ceramic tiles with perfectly even joints and laser-level precision.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>

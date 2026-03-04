@@ -1,0 +1,88 @@
+---
+// Hero.astro - TypeScript Safe & Validated Images
+---
+<section class="relative min-h-[85vh] flex items-center overflow-hidden border-b-2 border-slate-300 mt-[-5px]">
+  
+  <div class="absolute inset-0 z-0 bg-brand-blue">
+    <div id="hero-bg-0" class="absolute inset-0 bg-cover bg-center transition-opacity duration-1000 ease-in-out opacity-100" 
+         style="background-image: url('https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=1920&q=80');">
+    </div>
+    
+    <div id="hero-bg-1" class="absolute inset-0 bg-cover bg-center transition-opacity duration-1000 ease-in-out opacity-0" 
+         style="background-image: url('https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=1920&q=80');">
+    </div>
+    
+    <div id="hero-bg-2" class="absolute inset-0 bg-cover bg-center transition-opacity duration-1000 ease-in-out opacity-0" 
+         style="background-image: url('https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1920&q=80');">
+    </div>
+  </div>
+
+  <div class="absolute inset-0 z-10 bg-brand-blue/70 backdrop-blur-[2px]"></div>
+
+  <div class="max-w-6xl mx-auto px-8 lg:px-16 xl:px-20 py-24 md:py-32 relative z-20 flex flex-col items-center text-center">
+    
+    <div class="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-full bg-accent text-brand-blue font-bold text-xs tracking-widest uppercase mb-10 shadow-lg">
+      <span class="relative flex h-2.5 w-2.5">
+        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-blue opacity-75"></span>
+        <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-brand-blue"></span>
+      </span>
+      Taking Bookings for 2026
+    </div>
+
+    <h1 class="text-4xl md:text-6xl lg:text-7xl font-black text-white tracking-tight leading-tight mb-8 max-w-5xl">
+      Kitchen & Bathroom Tiling Specialist across <span class="text-accent">Herts & Cambs.</span>
+    </h1>
+    
+    <p class="text-lg md:text-xl text-slate-100 font-light max-w-3xl mb-12 leading-relaxed">
+      Transforming homes with sharp lines, even joints, and a clean, modern finish. Premium interior craftsmanship you can rely on, covering Cambourne and surrounding areas.
+    </p>
+
+    <div class="flex flex-col sm:flex-row gap-4 items-center">
+      <button class="open-quote cursor-pointer w-full sm:w-auto px-12 py-5 bg-white text-brand-blue text-sm font-black uppercase tracking-widest hover:bg-accent hover:text-brand-blue transition-all duration-300 shadow-2xl hover:shadow-accent/30 transform hover:-translate-y-1">
+        Request a Site Visit
+      </button>
+    </div>
+
+    <div class="mt-20 pt-10 border-t border-white/20 w-full max-w-4xl flex flex-wrap justify-center gap-6 text-sm font-bold uppercase tracking-wider text-white">
+      <div class="flex items-center gap-3 px-6 py-3 bg-slate-800/60 rounded-full border border-slate-700 backdrop-blur-sm shadow-inner">
+        <svg class="w-5 h-5 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
+        Proper Prep
+      </div>
+      <div class="flex items-center gap-3 px-6 py-3 bg-slate-800/60 rounded-full border border-slate-700 backdrop-blur-sm shadow-inner">
+        <svg class="w-5 h-5 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
+        Neatly Sealed
+      </div>
+      <div class="flex items-center gap-3 px-6 py-3 bg-slate-800/60 rounded-full border border-slate-700 backdrop-blur-sm shadow-inner">
+        <svg class="w-5 h-5 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
+        Fully Insured
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  // TypeScript-safe crossfade logic
+  document.addEventListener('DOMContentLoaded', () => {
+    // We cast these as HTMLElement | null to satisfy TypeScript
+    const bgs: (HTMLElement | null)[] = [
+      document.getElementById('hero-bg-0'),
+      document.getElementById('hero-bg-1'),
+      document.getElementById('hero-bg-2')
+    ];
+    
+    let currentIndex = 0;
+
+    setInterval(() => {
+      // 1. Fade out the current image (using ?. to check for null safely)
+      bgs[currentIndex]?.classList.remove('opacity-100');
+      bgs[currentIndex]?.classList.add('opacity-0');
+      
+      // 2. Move to the next index
+      currentIndex = (currentIndex + 1) % bgs.length;
+      
+      // 3. Fade in the new image
+      bgs[currentIndex]?.classList.remove('opacity-0');
+      bgs[currentIndex]?.classList.add('opacity-100');
+    }, 5000); 
+  });
+</script>

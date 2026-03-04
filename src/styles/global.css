@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  /* Samuel Paul Tiling Brand Colors */
+  --color-brand-blue: #0f172a; /* Deep Water Blue */
+  --color-accent: #74ccbf;     /* Your requested Hover/Highlight color */
+  --color-slate-grey: #475569;
+  --color-premium-white: #f8fafc;
+  
+  --font-sans: 'Inter', 'Poppins', sans-serif;
+}
+
+/* Custom Border for the Header separation */
+.header-divider {
+  @apply border-b border-slate-200/50;
+}
+
+:root {
+  background-color: var(--color-premium-white);
+  color: var(--color-brand-blue);
+}
